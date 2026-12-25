@@ -1,0 +1,8 @@
+bin/
+*.exe
+*.pdb
+*.user
+.vs/
+*.png
+self-test.out.txt
+self-test.err.txt
