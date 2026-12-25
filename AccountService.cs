@@ -47,9 +47,9 @@ namespace LocalAccountLab
                 return "前缀需以字母开头，只能包含字母、数字、下划线和短横线，最长 16 个字符。";
             }
 
-            if (request.Count < 1 || request.Count > 500)
+            if (request.Count < 1 || request.Count > 10000)
             {
-                return "数量范围为 1 到 500。";
+                return "数量范围为 1 到 10000。";
             }
 
             if (request.StartIndex < 0 || request.StartIndex > 99999)

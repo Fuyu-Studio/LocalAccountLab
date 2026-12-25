@@ -118,7 +118,7 @@ namespace LocalAccountLab
             form.RowStyles.Add(new RowStyle(SizeType.Absolute, 32));
             form.RowStyles.Add(new RowStyle(SizeType.Absolute, 48));
 
-            _countBox = NewNumber(1, 500, 10);
+            _countBox = NewNumber(1, 10000, 10);
             _startBox = NewNumber(0, 99999, 1);
             _widthBox = NewNumber(1, 6, 3);
             _threadBox = NewNumber(1, 16, 4);
